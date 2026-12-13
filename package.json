@@ -1,0 +1,16 @@
+{
+  "name": "adb-file-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local browser-based Android file manager powered by ADB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/api-contract.test.mjs tests/r4-regression.test.mjs tests/r5-regression.test.mjs tests/r6-regression.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

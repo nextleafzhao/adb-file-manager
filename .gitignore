@@ -1,0 +1,24 @@
+node_modules/
+
+# 日志
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量与本地配置
+.env
+.env.*
+*.local
+
+# 测试与构建产物
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+.cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
